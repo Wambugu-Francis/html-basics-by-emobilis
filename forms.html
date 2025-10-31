@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="forms.css">
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Reg Form</title>
+</head>
+<body>
+<div class="form-box">
+    <h2></h2>
+    <form action="#">
+        <h2>Welcome!! Create an account</h2>
+        <label for="fname">First name</label>
+        <input type="text" id="fname" name="fname" placeholder="Enter Your name.." required>
+        <label for="lname">Last Name</label>
+        <input type="text" id="lname" name="lname" placeholder="Enter Your last name.." required>
+        <label for="email">Email</label>
+        <input type="text" id="email" name="email" placeholder="Enter Your Email.." required>
+        <label for="pass">Password</label>
+        <input type="password" id="pass" name="pass" placeholder="Enter Your Password.." required>
+
+        <label for="male">Gender</label>
+            <input type="radio" id="male" name="gender" value="Male">Male <br>
+        <label for="female">Gender</label>
+            <input type="radio" id="female" name="gender" value="Female">Female <br>
+        <label for="other">Gender</label>
+            <input type="radio" id="other" name="gender" value="Other">Other <br>
+
+        <label for="course"> Select course </label>
+        <select name="course" id="course"></select>
+            <option value="Cyber security">Cyber security</option>
+            <option value="Web Development"> Web Development</option>
+            <option value="Data Science"> Data Science</option>
+            <option value="Artificial Intelligence"> Artificial Intelligence</option>
+         <button type="submit"> Register </button>
+
+    </form>
+</div>
+
+</body>
+</html>
